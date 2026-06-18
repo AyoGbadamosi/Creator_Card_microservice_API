@@ -57,4 +57,4 @@ This API strictly adheres to the provided `repository-service-endpoint` architec
 - **Consistent Error Handing**: Reused the template's existing `PERMERR` error code for delete access denial since it wasn't strictly specified in the assessment mapping.
 
 ---
-*Built with ❤️ for the Resilience 17 Assessment.*
+
