@@ -26,7 +26,6 @@ const ERROR_CODE = {
   NF02: 'NF02',
   AC03: 'AC03',
   AC04: 'AC04',
-  PR01: 'PR01',
 };
 
 const ERROR_STATUS_CODE_MAPPING = {
@@ -50,7 +49,6 @@ const ERROR_STATUS_CODE_MAPPING = {
   NF02: 404,
   AC03: 403,
   AC04: 403,
-  PR01: 403,
 };
 
 module.exports = { ERROR_CODE, ERROR_STATUS_CODE_MAPPING };

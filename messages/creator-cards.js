@@ -6,5 +6,4 @@ module.exports = {
   NF02: 'The requested card is currently a draft.',
   AC03: 'This is a private card. An access code is required.',
   AC04: 'The provided access code is incorrect.',
-  PR01: 'Permission denied: creator reference does not match.',
 };

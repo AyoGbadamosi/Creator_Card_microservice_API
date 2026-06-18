@@ -20,7 +20,7 @@ async function deleteCard(serviceData) {
 
   // 2. Validate creator_reference
   if (card.creator_reference !== validatedBody.creator_reference) {
-    throwAppError(CreatorCardsMessages.PR01, 'PR01');
+    throwAppError('Permission denied: creator reference does not match', 'PERMERR');
   }
 
   // 3. Delete the card (soft delete)

@@ -10,7 +10,7 @@ This project is an assessment implementation for the **Resilience 17 Venture Stu
 - **Public Card Retrieval**: Fetch published cards publicly using an auto-generated unique slug. Drafts and private cards are protected.
 - **Access Control**: Private cards are protected by an alphanumeric 6-character access code.
 - **Soft Deletes**: Cards are safely soft-deleted and removed from public access.
-- **Custom Error Handling**: Domain-specific error codes (e.g., `SL02`, `AC01`, `NF01`, `PR01`) mapped cleanly to appropriate HTTP status codes.
+- **Custom Error Handling**: Domain-specific error codes (e.g., `SL02`, `AC01`, `NF01`, `PERMERR`) mapped cleanly to appropriate HTTP status codes.
 
 ## Endpoints
 
@@ -54,7 +54,7 @@ This API strictly adheres to the provided `repository-service-endpoint` architec
 ## Design Decisions
 - **Deterministic Schemas**: The `service_rates` object dynamically defaults to `{ currency: null, rates: [] }` if missing, creating a highly predictable API schema for clients.
 - **Identifier Masking**: Responses strictly serialize internal `_id` into `id`, preventing MongoDB implementation leakage.
-- **Consistent Error Handing**: The template's custom `PERMERR` was aliased to a cleaner `PR01` HTTP 403 Forbidden error code to perfectly match the API's custom two-letter, two-number error conventions.
+- **Consistent Error Handing**: Reused the template's existing `PERMERR` error code for delete access denial since it wasn't strictly specified in the assessment mapping.
 
 ---
 *Built with ❤️ for the Resilience 17 Assessment.*
