@@ -1,14 +1,16 @@
 {
-  "name": "profold-be-api",
+  "name": "creator-card-api",
   "version": "1.0.0",
-  "description": "Project Scaffold for R17 Projects",
+  "description": "Creator Card Microservice API",
   "main": "app.js",
   "type": "commonjs",
   "repository": {
     "type": "git",
-    "url": "profold-be-api-1"
+    "url": "creator-card-api"
   },
   "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
     "test": "set USE_MOCK_MODEL=1 && mocha --recursive --require dotenv/config",
     "prepare": "husky",
     "commitlint": "commitlint --edit",

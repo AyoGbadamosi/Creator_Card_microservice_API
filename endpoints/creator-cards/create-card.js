@@ -1,0 +1,17 @@
+const { createHandler } = require('@app-core/server');
+const createCardService = require('../../services/creator-cards/create-card');
+
+module.exports = createHandler({
+  path: '/creator-cards',
+  method: 'post',
+  middlewares: [],
+  async handler(rc, helpers) {
+    const payload = rc.body;
+    const response = await createCardService(payload);
+    return {
+      status: helpers.http_statuses.HTTP_200_OK,
+      message: 'Creator Card Created Successfully.',
+      data: response,
+    };
+  },
+});
